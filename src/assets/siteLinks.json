@@ -35,11 +35,6 @@
     "link": "https://git.liucf.com/"
   },
   {
-    "icon": "Heartbeat",
-    "name": "Site Status",
-    "link": "https://status.liucf.com/status"
-  },
-  {
     "icon": "Server",
     "name": "Server",
     "link": "https://monitor.liucf.com/"
